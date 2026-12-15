@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "Peer skill exchange and time-credit platform where students teach what they know, learn what they need, and trade time credits instead of money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
